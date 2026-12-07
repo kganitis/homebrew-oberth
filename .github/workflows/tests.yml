@@ -1,0 +1,19 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  formula:
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Install from source
+        run: brew install --build-from-source kganitis/oberth/oberth
+      - name: Test
+        run: brew test kganitis/oberth/oberth
+      - name: Audit
+        run: brew audit --strict --online kganitis/oberth/oberth
