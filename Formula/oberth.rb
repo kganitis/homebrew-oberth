@@ -1,8 +1,8 @@
 class Oberth < Formula
   desc "Local console for every project on your Mac"
   homepage "https://github.com/kganitis/oberth"
-  url "https://github.com/kganitis/oberth/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "78dde7392bdb562d53e00e1382f8cae5cd917ee32ff41b6a41df749fa919ae17"
+  url "https://github.com/kganitis/oberth/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "bb3cddf05e671232bbcc80b18e53c35362012c7f920e67132c5bf770993c3432"
   license "MIT"
   head "https://github.com/kganitis/oberth.git", branch: "main"
 
