@@ -40,4 +40,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "oberth ${TAG#v}"
-          git push
+          git push origin HEAD:main
